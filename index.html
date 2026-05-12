@@ -165,15 +165,14 @@
 
   <header>
     <h1>Amazon Listing Analyzer</h1>
-    <p class="subtitle">Paste a real listing from amazon.de — get an AI score and improvement plan</p>
+    <p class="subtitle">Paste a real listing from amazon.de - get an AI score and improvement plan</p>
   </header>
 
   <div class="card">
     <div class="card-title">API key</div>
     <div class="field">
-      <label>Anthropic API key</label>
+      <label>Provide API key</label>
       <input type="password" id="apiKey" placeholder="sk-ant-..." />
-      <p class="hint">Stays in your browser only. Get one at <a href="https://console.anthropic.com" target="_blank">console.anthropic.com</a></p>
     </div>
   </div>
 
@@ -252,7 +251,7 @@ async function analyze() {
   const keywords = document.getElementById('keywords').value.trim();
   const err = document.getElementById('errorMsg');
   err.style.display = 'none';
-  if (!apiKey) { showError('Please enter your Anthropic API key.'); return; }
+  if (!apiKey) { showError('Please enter your API key.'); return; }
   if (!title && !bullets) { showError('Please enter at least a product title or bullet points.'); return; }
   document.getElementById('analyzeBtn').disabled = true;
   document.getElementById('status').classList.add('show');
